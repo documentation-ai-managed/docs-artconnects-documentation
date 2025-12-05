@@ -1,0 +1,107 @@
+---
+title: Authentication
+description: User authentication and account management in ArtConnects
+---
+
+## Authentication Overview
+
+ArtConnects provides secure and flexible authentication options to ensure your account and personal data remain protected. We support multiple login methods including email/password, social media authentication, and single sign-on for enterprise users.
+
+<Steps>
+  <Step title="Choose Login Method" icon="user">
+    Select from email registration, Google OAuth, or social media login options available on our sign-up page.
+  </Step>
+  <Step title="Verify Account" icon="check-circle">
+    Complete email verification or phone number confirmation to activate your account and access full platform features.
+  </Step>
+  <Step title="Set Up Profile" icon="settings">
+    Add profile information, upload an avatar, and configure privacy settings to personalize your experience.
+  </Step>
+  <Step title="Connect Integrations" icon="link">
+    Link your streaming accounts and social media profiles to import existing content and enhance recommendations.
+  </Step>
+</Steps>
+
+<Callout kind="info">All authentication data is encrypted using industry-standard protocols, and we never store plain-text passwords on our servers.</Callout>
+
+## API Authentication
+
+For developers integrating with ArtConnects, we provide robust API authentication using JWT tokens and OAuth 2.0 flows. Our API supports both personal access tokens for individual use and service accounts for automated applications.
+
+<Tabs>
+  <Tab title="Personal Access Tokens" icon="key">
+    Generate personal access tokens from your account settings for API access. These tokens inherit your account permissions and can be revoked at any time.
+  </Tab>
+  <Tab title="OAuth Applications" icon="shield">
+    Register OAuth applications to enable third-party integrations. Configure redirect URIs and permission scopes for secure data access.
+  </Tab>
+  <Tab title="Service Accounts" icon="server">
+    Create service accounts for automated processes and server-to-server communications with elevated permissions.
+  </Tab>
+</Tabs>
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const artConnects = require('artconnects-sdk');
+  
+  // Authenticate with API key
+  const client = new artConnects.Client({
+    apiKey: process.env.ARTCONNECTS_API_KEY
+  });
+  
+  // Get current user profile
+  const user = await client.getCurrentUser();
+  console.log('Authenticated as:', user.username);
+  ```
+  ```python
+  import os
+  from artconnects import ArtConnectsClient
+  
+  # Authenticate with API key
+  client = ArtConnectsClient(api_key=os.getenv('ARTCONNECTS_API_KEY'))
+  
+  # Get current user profile
+  user = client.get_current_user()
+  print(f'Authenticated as: {user.username}')
+  ```
+</CodeGroup>
+
+## Security Best Practices
+
+To maintain the security of your ArtConnects account, we recommend following these guidelines for password management and account protection.
+
+<ExpandableGroup>
+  <Expandable title="Password Requirements" default-open="true">
+    Passwords must be at least 8 characters long and contain a mix of uppercase, lowercase, numbers, and special characters. We recommend using a password manager for secure storage.
+  </Expandable>
+  <Expandable title="Two-Factor Authentication" default-open="false">
+    Enable 2FA using authenticator apps or SMS verification for an additional layer of security. This protects against unauthorized access even if your password is compromised.
+  </Expandable>
+  <Expandable title="Session Management" default-open="false">
+    Review active sessions in your account settings and log out from unused devices. Set automatic logout after periods of inactivity.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="alert">If you suspect unauthorized access to your account, immediately change your password and contact our support team for assistance.</Callout>
+
+## Account Recovery
+
+In case you forget your password or lose access to your account, ArtConnects provides multiple recovery options to help you regain control.
+
+<Steps>
+  <Step title="Initiate Recovery" icon="refresh-cw">
+    Click the "Forgot Password" link on the login page and enter your registered email address.
+  </Step>
+  <Step title="Verify Identity" icon="check">
+    Complete the verification process using a recovery code sent to your email or phone.
+  </Step>
+  <Step title="Reset Credentials" icon="lock">
+    Create a new password following our security requirements and log back into your account.
+  </Step>
+</Steps>
+
+Our authentication system supports international phone numbers and provides recovery options in multiple languages. If you encounter issues during the recovery process, our support team is available 24/7 to assist you.
+
+<Expandable title="Enterprise SSO" default-open="false">
+  Organizations can configure SAML-based single sign-on for seamless employee access. Contact our enterprise team for implementation details and custom integration options.
+</Expandable>

@@ -1,0 +1,145 @@
+---
+title: Community Features
+description: Connecting with other art and entertainment enthusiasts on ArtConnects
+---
+
+## Community Overview
+
+ArtConnects fosters a vibrant community where art and entertainment lovers can connect, share experiences, and discover new perspectives. Our platform provides multiple ways to engage with like-minded individuals.
+
+<Columns cols={3}>
+  <Card title="Discussion Forums" icon="message-square" href="#" cta="Join Discussions">
+    Participate in topic-specific forums covering genres, works, and themes.
+  </Card>
+  <Card title="User Groups" icon="users" href="#" cta="Find Groups">
+    Join or create groups focused on specific interests like indie films or classic literature.
+  </Card>
+  <Card title="Direct Messaging" icon="send" href="#" cta="Start Chatting">
+    Connect privately with other users for one-on-one conversations.
+  </Card>
+</Columns>
+
+## Forums and Discussions
+
+Our forum system organizes conversations by topic, making it easy to find relevant discussions and contribute meaningfully.
+
+<Tabs>
+  <Tab title="Genre Forums" icon="folder">
+    Dedicated spaces for each major genre, from action movies to classical music, where fans share recommendations and analysis.
+  </Tab>
+  <Tab title="Work-Specific Threads" icon="book-open">
+    Deep-dive discussions about specific movies, books, or albums with spoiler warnings and detailed analysis.
+  </Tab>
+  <Tab title="General Chat" icon="coffee">
+    Casual conversations about entertainment news, industry trends, and personal experiences.
+  </Tab>
+</Tabs>
+
+<Steps>
+  <Step title="Find Relevant Forums" icon="search">
+    Use the forum browser or search to locate discussions matching your interests.
+  </Step>
+  <Step title="Read Community Guidelines" icon="file-text">
+    Review posting guidelines to ensure respectful and constructive contributions.
+  </Step>
+  <Step title="Start Participating" icon="message-circle">
+    Begin with replies to existing threads, then create your own posts as you become comfortable.
+  </Step>
+  <Step title="Build Reputation" icon="star">
+    Earn community recognition through helpful contributions and quality discussions.
+  </Step>
+</Steps>
+
+<Callout kind="info">All forum posts are moderated to maintain a positive and inclusive environment for all users.</Callout>
+
+## Groups and Clubs
+
+Create or join specialized groups for more focused interactions with fellow enthusiasts.
+
+<ExpandableGroup>
+  <Expandable title="Public Groups" default-open="true">
+    Open groups anyone can join, perfect for broad interests like "Sci-Fi Lovers" or "Book Club Monthly Picks".
+  </Expandable>
+  <Expandable title="Private Groups" default-open="false">
+    Invitation-only groups for more intimate discussions, available to premium members.
+  </Expandable>
+  <Expandable title="Event-Based Groups" default-open="false">
+    Temporary groups formed around specific events like film festivals or book releases.
+  </Expandable>
+</ExpandableGroup>
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const artConnects = require('artconnects-sdk');
+  
+  const client = new artConnects.Client({
+    apiKey: 'your_api_key_here'
+  });
+  
+  // Join a community group
+  const groupId = 'sci-fi-discussion-group';
+  await client.joinGroup(groupId);
+  
+  // Post a message to group discussion
+  await client.createGroupPost(groupId, {
+    title: 'Best sci-fi movies of 2023',
+    content: 'What are your top picks this year?',
+    tags: ['movies', 'recommendations']
+  });
+  ```
+  ```python
+  from artconnects import ArtConnectsClient
+  
+  client = ArtConnectsClient(api_key='your_api_key_here')
+  
+  # Join a community group
+  group_id = 'sci-fi-discussion-group'
+  client.join_group(group_id)
+  
+  # Post a message to group discussion
+  client.create_group_post(group_id, {
+      'title': 'Best sci-fi movies of 2023',
+      'content': 'What are your top picks this year?',
+      'tags': ['movies', 'recommendations']
+  })
+  ```
+</CodeGroup>
+
+<Callout kind="tip">Use the group discovery feature to find communities based on your content ratings and forum activity.</Callout>
+
+## Direct Messaging
+
+Connect personally with other users through our secure messaging system.
+
+<Expandable title="Messaging Features" default-open="true">
+  Send text messages, share content links, and create group chats with multiple users. All messages support rich formatting and media attachments.
+</Expandable>
+
+<Expandable title="Privacy Controls" default-open="false">
+  Control who can message you with options ranging from "anyone" to "friends only" to "no one".
+</Expandable>
+
+<Expandable title="Content Sharing" default-open="false">
+  Share movies, books, and music directly in conversations with automatic rich previews and recommendation tracking.
+</Expandable>
+
+## Community Guidelines
+
+To maintain a positive environment, all users must adhere to our community standards.
+
+<Steps>
+  <Step title="Be Respectful" icon="heart">
+    Treat all community members with courtesy and respect differing opinions.
+  </Step>
+  <Step title="Stay On Topic" icon="target">
+    Keep discussions relevant to the forum or group theme.
+  </Step>
+  <Step title="No Spoilers" icon="eye-off">
+    Use spoiler tags for plot details in work-specific discussions.
+  </Step>
+  <Step title="Report Issues" icon="flag">
+    Use the report feature for inappropriate content or behavior.
+  </Step>
+</Steps>
+
+<Callout kind="alert">Violations of community guidelines may result in temporary suspension or permanent account termination.</Callout>

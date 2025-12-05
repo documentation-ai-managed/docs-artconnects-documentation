@@ -1,0 +1,100 @@
+---
+title: Introduction
+description: Overview of ArtConnects and its core capabilities
+---
+
+## Getting Started
+
+ArtConnects brings together art and entertainment enthusiasts through a vibrant platform for discovering and discussing movies, series, books, and music. Whether you're a casual viewer seeking recommendations or a dedicated cinephile exploring deep analysis, our community provides the perfect space to connect with like-minded individuals.
+
+<Columns cols={3}>
+  <Card title="Discover Content" icon="search" href="#discovery" cta="Explore">
+    Browse our extensive library of movies, series, books, and music with personalized recommendations tailored to your tastes.
+  </Card>
+  <Card title="Join Discussions" icon="message-square" href="#community" cta="Connect">
+    Engage with fellow enthusiasts in meaningful conversations about your favorite works and discover new perspectives.
+  </Card>
+  <Card title="Build Your Profile" icon="user" href="#authentication" cta="Get Started">
+    Create your personal space to track watched content, rate favorites, and share your reviews with the community.
+  </Card>
+</Columns>
+
+## Key Features
+
+ArtConnects offers a comprehensive suite of features designed to enhance your entertainment experience. Our platform integrates seamlessly with popular streaming services and bookstores, allowing you to import your existing watchlists and reading lists.
+
+<Tabs>
+  <Tab title="Movies & Series" icon="play-circle">
+    Explore detailed information about films and TV shows, including cast, crew, ratings, and user reviews. Create custom watchlists and get notified about new releases in your favorite genres.
+  </Tab>
+  <Tab title="Books & Music" icon="book-open">
+    Discover literary works and musical albums with comprehensive metadata, author biographies, and community discussions. Track your reading progress and create playlists for different moods.
+  </Tab>
+  <Tab title="Community" icon="users">
+    Connect with users who share your interests through forums, direct messaging, and collaborative recommendation lists. Join genre-specific groups and participate in themed challenges.
+  </Tab>
+</Tabs>
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Create your free account using email or social media login to access all platform features.
+  </Step>
+  <Step title="Set Preferences" icon="settings">
+    Customize your profile with favorite genres, preferred content types, and notification settings.
+  </Step>
+  <Step title="Start Exploring" icon="compass">
+    Browse recommendations, join discussions, and begin building your entertainment journey.
+  </Step>
+</Steps>
+
+<Callout kind="tip">Pro tip: Enable notifications for your favorite genres to stay updated on new releases and community discussions.</Callout>
+
+<Expandable title="Platform Integrations" default-open="false">
+  ArtConnects integrates with major streaming platforms and online bookstores to provide a unified experience. Import your existing libraries and sync viewing progress across devices.
+</Expandable>
+
+<ExpandableGroup>
+  <Expandable title="Frequently Asked Questions" default-open="false">
+    How do I import my existing watchlist? Simply connect your streaming accounts in the settings panel, and we'll automatically sync your viewing history.
+  </Expandable>
+  <Expandable title="Can I create private groups?" default-open="false">
+    Yes, premium users can create private discussion groups for more intimate conversations about specific works or themes.
+  </Expandable>
+</ExpandableGroup>
+
+Our platform supports over 50 languages and provides localized content recommendations based on your location and preferences. Whether you're exploring Hollywood blockbusters or indie arthouse films, ArtConnects helps you find your next favorite entertainment experience.
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const artConnects = require('artconnects-sdk');
+  
+  // Initialize client
+  const client = new artConnects.Client({
+    apiKey: 'your_api_key_here'
+  });
+  
+  // Get personalized recommendations
+  const recommendations = await client.getRecommendations({
+    userId: '12345',
+    genres: ['drama', 'sci-fi'],
+    limit: 10
+  });
+  
+  console.log(recommendations);
+  ```
+  ```python
+  from artconnects import ArtConnectsClient
+  
+  # Initialize client
+  client = ArtConnectsClient(api_key='your_api_key_here')
+  
+  # Get personalized recommendations
+  recommendations = client.get_recommendations(
+      user_id='12345',
+      genres=['drama', 'sci-fi'],
+      limit=10
+  )
+  
+  print(recommendations)
+  ```
+</CodeGroup>

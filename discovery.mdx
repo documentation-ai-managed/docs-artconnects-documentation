@@ -1,0 +1,122 @@
+---
+title: Content Discovery
+description: Exploring and discovering content on the ArtConnects platform
+---
+
+## Content Discovery Features
+
+ArtConnects offers powerful discovery tools to help you find your next favorite movie, series, book, or album. Our intelligent recommendation engine analyzes your viewing and reading history to suggest content you'll love.
+
+<Columns cols={3}>
+  <Card title="Personalized Feed" icon="rss" href="#" cta="View Feed">
+    Get a curated feed of recommendations based on your ratings, watch history, and favorite genres.
+  </Card>
+  <Card title="Trending Content" icon="trending-up" href="#" cta="Explore Trends">
+    Discover what's popular among the community, including rising stars and critically acclaimed works.
+  </Card>
+  <Card title="Genre Exploration" icon="grid" href="#" cta="Browse Genres">
+    Dive deep into specific genres with curated collections and expert recommendations.
+  </Card>
+</Columns>
+
+## Recommendation Engine
+
+Our advanced recommendation system uses collaborative filtering and content-based algorithms to suggest content that matches your preferences. The more you interact with the platform, the better our suggestions become.
+
+<Tabs>
+  <Tab title="Based on Ratings" icon="star">
+    Get recommendations from content similar to items you've rated highly. Our system identifies patterns in your preferences across different media types.
+  </Tab>
+  <Tab title="Similar Users" icon="users">
+    Discover content loved by users with similar tastes. See what other fans of your favorite director or author are watching and reading.
+  </Tab>
+  <Tab title="Trending Now" icon="fire">
+    Explore content gaining popularity in real-time, from viral hits to critically acclaimed releases.
+  </Tab>
+</Tabs>
+
+<Steps>
+  <Step title="Rate Content" icon="thumbs-up">
+    Rate movies, series, books, and music you've experienced to improve your recommendations.
+  </Step>
+  <Step title="Add to Lists" icon="list">
+    Create custom lists like "Want to Watch" or "Favorites" to organize your discovery journey.
+  </Step>
+  <Step title="Follow Users" icon="user-plus">
+    Follow other users whose tastes align with yours to see their ratings and reviews in your feed.
+  </Step>
+  <Step title="Explore Categories" icon="folder">
+    Browse by genre, decade, country, or mood to find content matching your current interests.
+  </Step>
+</Steps>
+
+<Callout kind="tip">Try our "Surprise Me" feature for completely random recommendations that might introduce you to unexpected gems.</Callout>
+
+## Search and Filtering
+
+Our comprehensive search functionality allows you to find specific content using advanced filters and sorting options.
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const artConnects = require('artconnects-sdk');
+  
+  const client = new artConnects.Client({
+    apiKey: 'your_api_key_here'
+  });
+  
+  // Search for sci-fi movies from the 1980s
+  const results = await client.searchContent({
+    query: 'space',
+    type: 'movie',
+    genre: 'sci-fi',
+    yearRange: { start: 1980, end: 1989 },
+    sortBy: 'rating',
+    limit: 20
+  });
+  
+  console.log('Found', results.length, 'movies');
+  ```
+  ```python
+  from artconnects import ArtConnectsClient
+  
+  client = ArtConnectsClient(api_key='your_api_key_here')
+  
+  # Search for sci-fi movies from the 1980s
+  results = client.search_content(
+      query='space',
+      type='movie',
+      genre='sci-fi',
+      year_range={'start': 1980, 'end': 1989},
+      sort_by='rating',
+      limit=20
+  )
+  
+  print(f'Found {len(results)} movies')
+  ```
+</CodeGroup>
+
+<ExpandableGroup>
+  <Expandable title="Advanced Search Operators" default-open="false">
+    Use operators like "AND", "OR", "NOT" in search queries. For example: "space opera AND NOT star wars" to find space operas excluding Star Wars.
+  </Expandable>
+  <Expandable title="Content Types" default-open="true">
+    Search across movies, TV series, books, music albums, and podcasts with unified results and filtering options.
+  </Expandable>
+  <Expandable title="Location-Based Discovery" default-open="false">
+    Find content popular in your region or discover international works that are gaining global attention.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="success">Over 10 million pieces of content are available in our database, with new additions every day from user contributions and automated imports.</Callout>
+
+## Community-Driven Discovery
+
+Leverage the wisdom of the ArtConnects community to find hidden gems and avoid disappointments.
+
+<Expandable title="User Reviews and Ratings" default-open="true">
+  Read detailed reviews from verified users, see average ratings by demographic groups, and filter content based on critic vs. user scores.
+</Expandable>
+
+<Expandable title="Discussion Forums" default-open="false">
+  Participate in genre-specific forums where users discuss recent releases, share recommendations, and debate interpretations.
+</Expandable>
